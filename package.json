@@ -1,0 +1,46 @@
+{
+  "name": "ai-detect-cli",
+  "version": "1.0.0",
+  "description": "AI detection scoring tool with humanization suggestions",
+  "main": "dist/index.js",
+  "bin": {
+    "ai-detect": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai-detection",
+    "text-analysis",
+    "cli",
+    "humanization",
+    "content-analysis"
+  ],
+  "author": "LXGIC Studios <lxgicstudios@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/ai-detect.git"
+  },
+  "homepage": "https://github.com/lxgicstudios/ai-detect",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/jest": "^29.5.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^5.3.0",
+    "chokidar": "^3.5.3",
+    "dotenv": "^16.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
